@@ -1,0 +1,34 @@
+  //grading system
+
+#include <stdio.h>
+ int main(){
+
+
+    int marks;
+
+    printf("Enter your marks :");
+    printf(" Enter your marks piyush\n");
+    scanf("%d",&marks);
+
+
+    if (marks>=60){
+        printf("First Division\n");
+    }
+    else if (marks<60 && marks>=45){
+        printf("Second Division\n");
+    }
+    else if (marks>=33){
+        printf("Third Division\n");
+    }
+    else if (marks<33){ 
+        printf("Fail\n"); 
+    }
+        return 0;    
+
+
+
+
+
+
+
+}   
